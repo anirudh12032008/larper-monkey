@@ -2,7 +2,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 400
+const SPEED = 500
 func _physics_process(delta: float) -> void:
 	var dir = Input.get_axis("ui_left", "ui_right")
 	if dir:

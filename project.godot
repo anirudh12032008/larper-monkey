@@ -11,13 +11,13 @@ config_version=5
 [application]
 
 config/name="larper monkey"
+run/main_scene="uid://tdg7v10jgpte"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [editor_plugins]
 

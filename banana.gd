@@ -1,7 +1,7 @@
 extends Area2D
 
 
-var speed = 200
+var speed = 150
 
 
 @onready var main_scene = get_parent()
@@ -10,6 +10,7 @@ var speed = 200
 func _process(delta: float) -> void:
 	position.y += speed *delta
 	if position.y >800:
+		
 		queue_free()
 
 
