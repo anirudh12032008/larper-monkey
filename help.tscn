@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ihsns430qx3y"]
 
+[ext_resource type="Script" uid="uid://cjfv21op34itx" path="res://help.gd" id="1_4abyq"]
 [ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="1_e3oed"]
 
 [node name="Control" type="Control" unique_id=1876397197]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_4abyq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1349203767]
 position = Vector2(578, 328)
@@ -26,9 +28,20 @@ color = Color(0.5647059, 0.5647059, 0.5647059, 0.40784314)
 
 [node name="Label" type="Label" parent="." unique_id=689899489]
 layout_mode = 0
-offset_left = 30.0
-offset_top = 292.0
-offset_right = 1215.0
-offset_bottom = 388.0
+offset_left = 35.0
+offset_top = 201.0
+offset_right = 1220.0
+offset_bottom = 297.0
 theme_override_font_sizes/font_size = 65
 text = "CATCH THE BANANAS ITS SIMPLE!!!!"
+
+[node name="Button" type="Button" parent="." unique_id=887878840]
+layout_mode = 0
+offset_left = 501.0
+offset_top = 332.0
+offset_right = 652.0
+offset_bottom = 416.0
+theme_override_font_sizes/font_size = 55
+text = "BACK"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

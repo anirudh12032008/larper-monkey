@@ -14,8 +14,8 @@ size = Vector2(94, 127)
 script = ExtResource("1_h2yge")
 
 [node name="background" type="Sprite2D" parent="." unique_id=148464730]
-position = Vector2(578.99994, 325.5)
-scale = Vector2(1.5788044, 1.5772947)
+position = Vector2(577.5, 326.5)
+scale = Vector2(1.5506667, 1.4402655)
 texture = ExtResource("2_1bvp3")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=815144826]
@@ -34,8 +34,12 @@ texture = ExtResource("1_ig7tw")
 position = Vector2(6, 11.5)
 shape = SubResource("RectangleShape2D_0xm2m")
 
+[node name="Timer2" type="Timer" parent="." unique_id=15656402]
+wait_time = 4.0
+autostart = true
+
 [node name="Timer" type="Timer" parent="." unique_id=1829798905]
-wait_time = 0.4
+wait_time = 2.0
 autostart = true
 
 [node name="Life" type="Label" parent="." unique_id=174828214]
@@ -62,4 +66,5 @@ theme_override_fonts/font = SubResource("SystemFont_7mycd")
 theme_override_font_sizes/font_size = 18
 text = "SCORE: 0"
 
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

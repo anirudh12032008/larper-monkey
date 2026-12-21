@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://2x6e0s40utm8"]
+
+[ext_resource type="Script" uid="uid://dx5dyv10chmxm" path="res://bomb.gd" id="1_4fn8o"]
+[ext_resource type="Texture2D" uid="uid://cr8kiaqd1ds8n" path="res://bomb Background Removed.png" id="1_573fp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j810f"]
+radius = 23.0
+
+[node name="Bomb" type="Area2D" unique_id=1144750010]
+script = ExtResource("1_4fn8o")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1147863468]
+position = Vector2(9, -9)
+scale = Vector2(0.08, 0.08)
+texture = ExtResource("1_573fp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=100212385]
+shape = SubResource("CircleShape2D_j810f")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

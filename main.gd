@@ -3,12 +3,12 @@ extends Node
 var score = 0
 var life = 3
 var banana_scene = preload("res://banana.tscn")
+var bomb_scene = preload("res://bomb.tscn")
 
 func _on_timer_timeout() -> void:
 	 # Replace with function body.
 	var banana = banana_scene.instantiate()
-	var vp = get_viewport().get_visible_rect().size
-	print(vp)
+	#var vp = get_viewport().get_visible_rect().size
 	#idk why tf this is not working :sob: so i'll just hardcode
 	var minx = -430
 	#var minx = minf(50,vp.x*0.5)
@@ -32,3 +32,18 @@ func update_life():
 	$Life.text = "LIVES: "+ str(life)
 	if life <= 0:
 		game_over()
+
+
+func _on_timer_2_timeout() -> void:
+	 # Replace with function body.
+	var bomb = bomb_scene.instantiate()
+	#var vp = get_viewport().get_visible_rect().size
+	#idk why tf this is not working :sob: so i'll just hardcode
+	var minx = 60
+	#var minx = minf(50,vp.x*0.5)
+	var maxx = 1100
+	#var maxx = maxf(vp.x -margin, minx)
+	bomb.position = Vector2(randf_range(minx, maxx),100)
+
+	#banana.position = Vector2(-430,0)
+	add_child(bomb)
