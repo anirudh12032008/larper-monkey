@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://ihsns430qx3y"]
+
+[ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="1_e3oed"]
+
+[node name="Control" type="Control" unique_id=1876397197]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1349203767]
+position = Vector2(578, 328)
+scale = Vector2(1.5386667, 1.4424778)
+texture = ExtResource("1_e3oed")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=243891568]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5647059, 0.5647059, 0.5647059, 0.40784314)
+
+[node name="Label" type="Label" parent="." unique_id=689899489]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 292.0
+offset_right = 1215.0
+offset_bottom = 388.0
+theme_override_font_sizes/font_size = 65
+text = "CATCH THE BANANAS ITS SIMPLE!!!!"
