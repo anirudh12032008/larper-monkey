@@ -1,5 +1,46 @@
 [gd_scene format=3 uid="uid://tdg7v10jgpte"]
 
+[ext_resource type="Script" uid="uid://bwbafihkcibdu" path="res://player.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://c0miaxr1s3gb5" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bpausfvc8wtg8" path="res://monkey.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://ccjqv8kkji4ll" path="res://hills.jpg" id="2_1bvp3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(94, 127)
+
 [node name="Node" type="Node" unique_id=812767450]
+script = ExtResource("1_h2yge")
+
+[node name="background" type="Sprite2D" parent="." unique_id=148464730]
+position = Vector2(578.25, 323)
+scale = Vector2(1.7970451, 1.7833333)
+texture = ExtResource("2_1bvp3")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=815144826]
+auto_translate_mode = 1
+position = Vector2(615, 532)
+scale = Vector2(1.6020263, 1.494413)
+script = ExtResource("1_0xm2m")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=2057369214]
+position = Vector2(8.000007, 9.499999)
+scale = Vector2(0.22857147, 0.22428566)
+texture = ExtResource("1_ig7tw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1055814231]
+position = Vector2(6, 11.5)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="Timer" type="Timer" parent="." unique_id=1829798905]
+autostart = true
+
+[node name="Label" type="Label" parent="." unique_id=1955246012]
+offset_left = 984.0
+offset_top = 14.0
+offset_right = 1053.0
+offset_bottom = 37.0
+scale = Vector2(2.2057076, 2.208674)
+text = "SCORE: 0"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

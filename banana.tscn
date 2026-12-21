@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://by8hfkcaxnac6"]
+
+[ext_resource type="Texture2D" uid="uid://diqk7155uhvcq" path="res://banana.png" id="1_mb6cj"]
+[ext_resource type="Script" uid="uid://cv5qq2y3vk15p" path="res://banana.gd" id="1_s1qo3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mb6cj"]
+radius = 202.43652
+height = 793.8623
+
+[node name="Banana" type="Area2D" unique_id=1665105203]
+script = ExtResource("1_s1qo3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2090882218]
+position = Vector2(498.00006, 376)
+scale = Vector2(0.054622844, 0.07177196)
+texture = ExtResource("1_mb6cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=41183297]
+position = Vector2(500, 374)
+rotation = 1.163719
+scale = Vector2(0.06800413, 0.05924784)
+skew = -0.23282337
+shape = SubResource("CapsuleShape2D_mb6cj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
