@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dqd1pgtx5fl0f"]
+
+[ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="1_lti8b"]
+
+[node name="Control" type="Control" unique_id=1432124200]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=971867121]
+position = Vector2(576.5, 327)
+scale = Vector2(1.54, 1.4557523)
+texture = ExtResource("1_lti8b")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1675295250]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5568628, 0.5568628, 0.5568628, 0.36078432)

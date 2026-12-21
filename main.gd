@@ -19,6 +19,10 @@ func _on_timer_timeout() -> void:
 	add_child(banana)
 
 
+func game_over():
+	GameState.last_score = score
+	get_tree().change_scene_to_file("res://game_over.tscn")
+
 func update_score():
 	score += 1
 	$Score.text = "SCORE: " + str(score)
@@ -26,3 +30,5 @@ func update_score():
 func update_life():
 	life -= 1
 	$Life.text = "LIVES: "+ str(life)
+	if life <= 0:
+		game_over()

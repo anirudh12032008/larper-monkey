@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bwbafihkcibdu" path="res://player.gd" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://c0miaxr1s3gb5" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="Texture2D" uid="uid://bpausfvc8wtg8" path="res://monkey.png" id="1_ig7tw"]
-[ext_resource type="Texture2D" uid="uid://ccjqv8kkji4ll" path="res://hills.jpg" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="2_1bvp3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(94, 127)
@@ -14,8 +14,8 @@ size = Vector2(94, 127)
 script = ExtResource("1_h2yge")
 
 [node name="background" type="Sprite2D" parent="." unique_id=148464730]
-position = Vector2(578.25, 323)
-scale = Vector2(1.7970451, 1.7833333)
+position = Vector2(578.99994, 325.5)
+scale = Vector2(1.5788044, 1.5772947)
 texture = ExtResource("2_1bvp3")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=815144826]
@@ -44,7 +44,6 @@ offset_top = 14.000002
 offset_right = 91.0
 offset_bottom = 40.0
 scale = Vector2(2.2057076, 2.208674)
-theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = SubResource("SystemFont_7mycd")
@@ -57,7 +56,6 @@ offset_top = 8.0
 offset_right = 994.0
 offset_bottom = 34.0
 scale = Vector2(2.2057076, 2.208674)
-theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = SubResource("SystemFont_7mycd")
