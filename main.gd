@@ -20,7 +20,7 @@ func _on_timer_timeout() -> void:
 
 
 func game_over():
-	GameState.last_score = score
+	GameState.submit_score(score)
 	get_tree().change_scene_to_file("res://game_over.tscn")
 
 func update_score():

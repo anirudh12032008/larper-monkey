@@ -39,7 +39,7 @@ wait_time = 4.0
 autostart = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1829798905]
-wait_time = 2.0
+wait_time = 0.5
 autostart = true
 
 [node name="Life" type="Label" parent="." unique_id=174828214]

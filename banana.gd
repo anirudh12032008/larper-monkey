@@ -14,7 +14,7 @@ func _process(delta: float) -> void:
 	if position.y + sprite_h*0.33 >screen_end:
 		get_parent().update_life()
 		queue_free()
-
+	speed += 1
 
 func _on_body_entered(body: Node2D) -> void:
 	 # Replace with function body.

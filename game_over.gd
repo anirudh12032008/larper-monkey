@@ -2,6 +2,7 @@ extends Control
 
 func _ready() -> void:
 	$VBoxContainer/Score.text = "SCORE: " + str(GameState.last_score)
+	$VBoxContainer/HighScore.text = "HIGH SCORE: " + str(GameState.high_score)
 
 
 

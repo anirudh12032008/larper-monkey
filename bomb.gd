@@ -1,7 +1,7 @@
 extends Area2D
 
 
-var speed2 = 400
+var speed2 = 200
 
 
 @onready var main_scene = get_parent()
@@ -14,9 +14,7 @@ func _process(delta: float) -> void:
 	if position.y - sprite_h*0.5 >screen_end:
 		queue_free()
 
-
 func _on_body_entered(body: Node2D) -> void:
 	 # Replace with function body.
 	get_parent().update_life()
-	print("bombeddd")
 	queue_free()

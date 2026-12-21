@@ -1,10 +1,12 @@
 extends Control
 
+func _ready() -> void:
+	$HighScore.text = "HIGH SCORE: " + str(GameState.high_score)
+
 
 func _on_button_pressed() -> void:
 	 # Replace with function body.
 	get_tree().change_scene_to_file("res://main.tscn")
-
 
 
 func _on_button_2_pressed() -> void:
