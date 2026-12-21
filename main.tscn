@@ -35,13 +35,27 @@ position = Vector2(6, 11.5)
 shape = SubResource("RectangleShape2D_0xm2m")
 
 [node name="Timer" type="Timer" parent="." unique_id=1829798905]
+wait_time = 0.4
 autostart = true
 
+[node name="Life" type="Label" parent="." unique_id=174828214]
+offset_left = 14.0
+offset_top = 14.000002
+offset_right = 91.0
+offset_bottom = 40.0
+scale = Vector2(2.2057076, 2.208674)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_7mycd")
+theme_override_font_sizes/font_size = 18
+text = "LIVES: 3"
+
 [node name="Score" type="Label" parent="." unique_id=1955246012]
-offset_left = 928.0
-offset_top = 7.000001
-offset_right = 1005.0
-offset_bottom = 33.0
+offset_left = 917.0
+offset_top = 8.0
+offset_right = 994.0
+offset_bottom = 34.0
 scale = Vector2(2.2057076, 2.208674)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
