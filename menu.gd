@@ -2,6 +2,8 @@ extends Control
 
 func _ready() -> void:
 	$HighScore.text = "HIGH SCORE: " + str(GameState.high_score)
+	$Music.text = "Music: ON" if GameState.music else "Music: OFF"
+
 
 
 func _on_button_pressed() -> void:
@@ -15,4 +17,6 @@ func _on_button_2_pressed() -> void:
 
 
 func _on_music_pressed() -> void:
-	pass # Replace with function body.
+	GameState.toggle_music()
+	$Music.text = "Music: ON" if GameState.music else "Music: OFF"
+	# Replace with function body.

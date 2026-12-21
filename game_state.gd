@@ -4,10 +4,23 @@ const SAVE_PATH = "user://save_data.cfg"
 
 var high_score := 0
 var last_score := 0
- 
+var music := true
 
+
+var _music_player = AudioStreamPlayer.new()
+
+# took help from online docs for the music part since this is my first time dealing with this
+const MUSIC_PATH = preload("res://music.mp3")
 func _ready() -> void:
+	_music_player.stream = MUSIC_PATH
+	add_child(_music_player)
+	_music_player.play()
 	load_high_score()
+	
+func toggle_music() -> void:
+	music = not music
+	_music_player.stream_paused = not music
+	
 
 func submit_score(score: int) -> void:
 	last_score = score
