@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjfv21op34itx" path="res://help.gd" id="1_4abyq"]
 [ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="1_e3oed"]
+[ext_resource type="FontFile" uid="uid://vmusma74e68r" path="res://PressStart2P-Regular.ttf" id="3_l2nui"]
 
 [node name="Control" type="Control" unique_id=1876397197]
 layout_mode = 3
@@ -28,12 +29,14 @@ color = Color(0.5647059, 0.5647059, 0.5647059, 0.40784314)
 
 [node name="Label" type="Label" parent="." unique_id=689899489]
 layout_mode = 0
-offset_left = 35.0
-offset_top = 201.0
-offset_right = 1220.0
-offset_bottom = 297.0
-theme_override_font_sizes/font_size = 65
-text = "CATCH THE BANANAS ITS SIMPLE!!!!"
+offset_left = 207.0
+offset_top = 177.0
+offset_right = 1392.0
+offset_bottom = 273.0
+theme_override_fonts/font = ExtResource("3_l2nui")
+theme_override_font_sizes/font_size = 45
+text = "CATCH THE BANANAS
+ ITS SIMPLE!!!!"
 
 [node name="Button" type="Button" parent="." unique_id=887878840]
 layout_mode = 0
@@ -41,6 +44,7 @@ offset_left = 501.0
 offset_top = 332.0
 offset_right = 652.0
 offset_bottom = 416.0
+theme_override_fonts/font = ExtResource("3_l2nui")
 theme_override_font_sizes/font_size = 55
 text = "BACK"
 

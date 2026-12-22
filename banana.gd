@@ -22,7 +22,6 @@ func _on_body_entered(body: Node2D) -> void:
 	 # Replace with function body.
 	var _music_player = AudioStreamPlayer.new()
 
-# took help from online docs for the music part since this is my first time dealing with this
 	_music_player.stream = MUSIC_PATH
 	GameState.add_child(_music_player)
 	_music_player.finished.connect(_music_player.queue_free)

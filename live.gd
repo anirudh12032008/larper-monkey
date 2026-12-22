@@ -26,5 +26,7 @@ func _on_body_entered(body: Node2D) -> void:
 	GameState.add_child(_music_player)
 	_music_player.finished.connect(_music_player.queue_free)
 	_music_player.play()
+	get_parent().hit_live()
+
 	get_parent().update_life(1)
 	queue_free()

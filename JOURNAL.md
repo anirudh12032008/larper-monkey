@@ -10,3 +10,5 @@ This was my first time using godot so i had no idea on how to start building the
 So now I got a hang of how to use Godot I started to create some more scenes on my own and created a Game Over screen which also shows the score which is saved in global variables and a menu screen which uses buttons for navigation and a stupid ahh help page, I also added bombs which respawns every 4 sec and removed lives! now i wanna work with high score, music and lives uprgades
 
 ### Devlog - 3
+## Added lives, highscore, SFX
+so i am feeling like a pro now in godot lol so I used the same logic I did for bombs to add new lives and I also used file system to create and save the high score and music state there, i also downloaded soem sound effects from pixabay and added them, now i feel like most of the work is done!!!

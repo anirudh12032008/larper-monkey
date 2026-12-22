@@ -4,14 +4,24 @@
 [ext_resource type="Script" uid="uid://c0miaxr1s3gb5" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="Texture2D" uid="uid://bpausfvc8wtg8" path="res://monkey.png" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="2_1bvp3"]
+[ext_resource type="FontFile" uid="uid://vmusma74e68r" path="res://PressStart2P-Regular.ttf" id="5_lquwl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 size = Vector2(94, 127)
 
-[sub_resource type="SystemFont" id="SystemFont_7mycd"]
-
 [node name="Node" type="Node" unique_id=812767450]
 script = ExtResource("1_h2yge")
+
+[node name="EffectsLayer" type="CanvasLayer" parent="." unique_id=1348819878]
+
+[node name="FlashRect" type="ColorRect" parent="EffectsLayer" unique_id=972598341]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0, 0.039215688, 0)
 
 [node name="background" type="Sprite2D" parent="." unique_id=148464730]
 position = Vector2(577.5, 326.5)
@@ -50,25 +60,29 @@ offset_bottom = 40.0
 scale = Vector2(2.2057076, 2.208674)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = SubResource("SystemFont_7mycd")
+theme_override_fonts/font = ExtResource("5_lquwl")
 theme_override_font_sizes/font_size = 18
 text = "LIVES: 3"
 
 [node name="Score" type="Label" parent="." unique_id=1955246012]
-offset_left = 917.0
-offset_top = 8.0
-offset_right = 994.0
-offset_bottom = 34.0
+offset_left = 863.0
+offset_top = 29.999998
+offset_right = 1007.0
+offset_bottom = 56.0
 scale = Vector2(2.2057076, 2.208674)
+pivot_offset = Vector2(77, 13)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = SubResource("SystemFont_7mycd")
+theme_override_fonts/font = ExtResource("5_lquwl")
 theme_override_font_sizes/font_size = 18
 text = "SCORE: 0"
 
 [node name="Timer3" type="Timer" parent="." unique_id=39291720]
 wait_time = 5.0
 autostart = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=394966317]
+anchor_mode = 0
 
 [connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

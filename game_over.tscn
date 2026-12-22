@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwkgaxeli3q0u" path="res://game_over.gd" id="1_y26ei"]
 [ext_resource type="Texture2D" uid="uid://c4g0o1ccocdhk" path="res://forest2.jpg" id="2_yxx3c"]
+[ext_resource type="FontFile" uid="uid://vmusma74e68r" path="res://PressStart2P-Regular.ttf" id="3_ccer4"]
 
 [node name="Control" type="Control" unique_id=1696565667]
 layout_mode = 3
@@ -42,30 +43,35 @@ alignment = 1
 
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=178446439]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
 theme_override_font_sizes/font_size = 67
 text = "GAME OVER"
 horizontal_alignment = 1
 
 [node name="Score" type="Label" parent="VBoxContainer" unique_id=251982556]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
 theme_override_font_sizes/font_size = 35
 text = "SCORE: 0"
 horizontal_alignment = 1
 
 [node name="HighScore" type="Label" parent="VBoxContainer" unique_id=1036693871]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
 theme_override_font_sizes/font_size = 35
 text = "HIGH SCORE: 0"
 horizontal_alignment = 1
 
 [node name="Restart" type="Button" parent="VBoxContainer" unique_id=796572613]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
 theme_override_font_sizes/font_size = 50
 text = "Restart
 "
 
 [node name="Menu" type="Button" parent="VBoxContainer" unique_id=1147336002]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
 theme_override_font_sizes/font_size = 40
 text = "Main Menu
 "
