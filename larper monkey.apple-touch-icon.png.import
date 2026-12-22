@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjmyy0sqp3ucr"
-path="res://.godot/imported/bomb.jpeg-308737d24e4e97f80827d3e51fb9ce78.ctex"
+uid="uid://xe8cxuyxw081"
+path="res://.godot/imported/larper monkey.apple-touch-icon.png-ec9dd38586a7797a9c40acd7c408851c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://bomb.jpeg"
-dest_files=["res://.godot/imported/bomb.jpeg-308737d24e4e97f80827d3e51fb9ce78.ctex"]
+source_file="res://larper monkey.apple-touch-icon.png"
+dest_files=["res://.godot/imported/larper monkey.apple-touch-icon.png-ec9dd38586a7797a9c40acd7c408851c.ctex"]
 
 [params]
 

@@ -53,10 +53,10 @@ wait_time = 0.7
 autostart = true
 
 [node name="Life" type="Label" parent="." unique_id=174828214]
-offset_left = 14.0
-offset_top = 14.000002
-offset_right = 91.0
-offset_bottom = 40.0
+offset_left = 32.0
+offset_top = 19.0
+offset_right = 176.0
+offset_bottom = 45.0
 scale = Vector2(2.2057076, 2.208674)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
@@ -65,10 +65,10 @@ theme_override_font_sizes/font_size = 18
 text = "LIVES: 3"
 
 [node name="Score" type="Label" parent="." unique_id=1955246012]
-offset_left = 863.0
-offset_top = 29.999998
-offset_right = 1007.0
-offset_bottom = 56.0
+offset_left = 884.0
+offset_top = 36.0
+offset_right = 1028.0
+offset_bottom = 62.0
 scale = Vector2(2.2057076, 2.208674)
 pivot_offset = Vector2(77, 13)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)

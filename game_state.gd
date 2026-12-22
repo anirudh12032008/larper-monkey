@@ -5,6 +5,7 @@ const SAVE_PATH = "user://save_data.cfg"
 var high_score := 0
 var last_score := 0
 var music := true
+var is_best = false
 
 
 var _music_player = AudioStreamPlayer.new()
@@ -24,7 +25,8 @@ func toggle_music() -> void:
 
 func submit_score(score: int) -> void:
 	last_score = score
-	if score>high_score:
+	is_best = score > high_score
+	if is_best:
 		high_score =score
 		save_high_score()
 	

@@ -48,6 +48,14 @@ theme_override_font_sizes/font_size = 67
 text = "GAME OVER"
 horizontal_alignment = 1
 
+[node name="NewBest" type="Label" parent="VBoxContainer" unique_id=2142567107]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ccer4")
+theme_override_font_sizes/font_size = 65
+text = "NEW BEST!"
+horizontal_alignment = 1
+
 [node name="Score" type="Label" parent="VBoxContainer" unique_id=251982556]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_ccer4")
