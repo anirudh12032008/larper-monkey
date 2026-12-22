@@ -14,7 +14,17 @@ func _process(delta: float) -> void:
 	if position.y - sprite_h*0.5 >screen_end:
 		queue_free()
 
+const MUSIC_PATH = preload("res://bomb.mp3")
+
 func _on_body_entered(body: Node2D) -> void:
 	 # Replace with function body.
-	get_parent().update_life()
+	var _music_player = AudioStreamPlayer.new()
+
+# took help from online docs for the music part since this is my first time dealing with this
+	_music_player.stream = MUSIC_PATH
+	GameState.add_child(_music_player)
+	_music_player.finished.connect(_music_player.queue_free)
+	_music_player.play()
+
+	get_parent().update_life(-1)
 	queue_free()

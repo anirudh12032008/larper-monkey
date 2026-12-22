@@ -39,7 +39,7 @@ wait_time = 4.0
 autostart = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1829798905]
-wait_time = 0.5
+wait_time = 0.7
 autostart = true
 
 [node name="Life" type="Label" parent="." unique_id=174828214]
@@ -66,5 +66,10 @@ theme_override_fonts/font = SubResource("SystemFont_7mycd")
 theme_override_font_sizes/font_size = 18
 text = "SCORE: 0"
 
+[node name="Timer3" type="Timer" parent="." unique_id=39291720]
+wait_time = 5.0
+autostart = true
+
 [connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer3" to="." method="_on_timer_3_timeout"]
